@@ -1,0 +1,16 @@
+{
+  "name": "eslint-plugin-prettier-min-repro",
+  "type": "module",
+  "description": "A minimal reproduction of an eslint-plugin-prettier regression",
+  "scripts": {
+    "lint": "eslint",
+    "sdks": "yarn dlx @yarnpkg/sdks vscode"
+  },
+  "packageManager": "yarn@4.12.0",
+  "devDependencies": {
+    "eslint": "^9.39.2",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-prettier": "^5.5.4",
+    "prettier": "^3.7.4"
+  }
+}
