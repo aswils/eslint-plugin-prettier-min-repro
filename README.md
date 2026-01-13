@@ -1,5 +1,8 @@
 # Minimal Reproduction
 
+NOTE: This is the `downgrade` branch with a functional set of dependencies. To
+test the regression, please switch to `main`.
+
 Beginning with v3.4.0 of eslint-plugin-prettier, diagnostics stopped working
 within code editors when using modern yarn. This repo provides a minimal
 reproduction for testing and bug reporting.
